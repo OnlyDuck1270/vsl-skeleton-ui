@@ -1,0 +1,5 @@
+mediapipe==1.2.3
+opencv-contrib-python==5.1.0.95
+imageio-ffmpeg==0.8.2
+gradio==6.32.0
+pytest==9.2.0
